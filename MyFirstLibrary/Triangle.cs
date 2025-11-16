@@ -15,6 +15,10 @@ class Triangle : IFigure
     {
         var p = (A + B + C) / 2;
         return Math.Sqrt(p * (p - A) * (p - C) * (p - B));
+    }
 
+    public bool IsTriangle()
+    {
+        return A + B > C && C + B > A && A + C > B;
     }
 }
